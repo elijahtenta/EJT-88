@@ -39,9 +39,9 @@ namespace {
 juce::File folderNamed(const juce::String& title) {
     const auto home=juce::File::getSpecialLocation(juce::File::userApplicationDataDirectory);
    #if JUCE_MAC
-    return home.getChildFile("Audio/Presets/" PLUGIN_MAKER "/"+title);
+    return home.getChildFile("Audio/Presets/Feedem Music Inc/"+title);
    #else
-    return home.getChildFile(PLUGIN_MAKER "/"+title+" Presets");
+    return home.getChildFile("Feedem Music Inc/"+title+" Presets");
    #endif
 }
 }

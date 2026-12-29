@@ -1,4 +1,4 @@
-# EJT 88 0.1.1
+# EJT 88 0.1.2
 
 EJT 88 is a vocal compressor for Logic Pro, by Elijah Tenta. It holds loud words back softly and lets go in two stages, the way optical compressors do.
 

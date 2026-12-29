@@ -2,11 +2,11 @@ cmake_minimum_required(VERSION 3.22)
 # These two must come before project(). They let one build run on Apple silicon and Intel Macs, macOS 12 and later.
 set(CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "Oldest macOS the plugin runs on")
 set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64" CACHE STRING "Mac chips to build for")
-project(Plugin VERSION 0.1.1 LANGUAGES C CXX)
+project(Plugin VERSION 0.1.2 LANGUAGES C CXX)
 
 # The plugin's name. This is the only place it stands: the window, Logic and the installer all take it from here.
 set(PLUGIN_TITLE "EJT 88")
-set(PLUGIN_MAKER "Feedem Music Inc")
+set(PLUGIN_MAKER "Lighthouse Soundz")
 
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
