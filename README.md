@@ -1,4 +1,4 @@
-# EJT 88 0.1.2
+# EJT 88 0.1.3
 
 EJT 88 is a vocal compressor for Logic Pro, by Elijah Tenta. It holds loud words back softly and lets go in two stages, the way optical compressors do.
 
@@ -50,6 +50,11 @@ cmake --build build --config Release --parallel
 auval -v aufx Cmpr Eltn
 ```
 
-Offline tests: add `-DPLUGIN_TESTS=ON`, then run SoundTests and WindowTests.
+Offline tests: add `-DPLUGIN_TESTS=ON`, then run SoundTests, WindowTests and PictureTests (the window's colours).
 
 The sound is original code in `Source/Compressor.*`, the screen in `Source/Screen.*`. The two pictures of the window in `Assets` are original 3D renders made for this plugin: `window-off.jpg` with everything off, `window-lit.jpg` with everything lit and the screen dark. JUCE 8.0.10 is used under its own licence, see https://juce.com/get-juce/. Typefaces: Chakra Petch, Michroma and DSEG, SIL Open Font License.
+
+## Changes in 0.1.3
+
+- The window shows its real colours on a Mac at every size. Until 0.1.2, red and blue were swapped in the window's pictures there, unless the window was exactly as large as they are.
+- The sound, layout, controls and settings are the same, and songs open as they were.

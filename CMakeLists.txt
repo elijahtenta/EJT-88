@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.22)
 # These two must come before project(). They let one build run on Apple silicon and Intel Macs, macOS 12 and later.
 set(CMAKE_OSX_DEPLOYMENT_TARGET "12.0" CACHE STRING "Oldest macOS the plugin runs on")
 set(CMAKE_OSX_ARCHITECTURES "arm64;x86_64" CACHE STRING "Mac chips to build for")
-project(Plugin VERSION 0.1.2 LANGUAGES C CXX)
+project(Plugin VERSION 0.1.3 LANGUAGES C CXX)
 
 # The plugin's name. This is the only place it stands: the window, Logic and the installer all take it from here.
 set(PLUGIN_TITLE "EJT 88")
@@ -54,7 +54,7 @@ juce_generate_juce_header(Plugin)
 
 option(PLUGIN_TESTS "Build the offline tests" OFF)
 if(PLUGIN_TESTS)
-  foreach(test SoundTests WindowTests)
+  foreach(test SoundTests WindowTests PictureTests)
     juce_add_console_app(${test} PRODUCT_NAME ${test})
     juce_generate_juce_header(${test})
     target_sources(${test} PRIVATE Tests/${test}.cpp ${PLUGIN_SOURCES})
